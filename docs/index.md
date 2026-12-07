@@ -94,9 +94,9 @@ You text the bot a song name. When Spotify returns more than one distinct track 
 - What changed between releases: the [changelog on GitHub](https://github.com/GeiserX/telegram-slskd-local-bot/blob/main/docs/CHANGELOG.md).
 - Building, testing and releasing it: [Development](development.md). The rest of the music pipeline and the other Telegram bots: [Related projects](related.md).
 
-## Support this project
+## Useful tools & discounts
 
-See [Support this project](support.md) for hosting offers and ways to fund development.
+Want a server to run the bot and slskd on, or a seedbox to stream the tracks it saves? See [Tools & Discounts](tools.md).
 
 ## License
 
