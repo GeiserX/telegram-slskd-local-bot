@@ -1,14 +1,22 @@
 # Support this project
 
-**Disclosure.** The links below are affiliate links. The maintainer may earn a commission at no extra cost to you.
+telegram-slskd-local-bot is free and open source, built and maintained by one developer. These are the ways to help it, from the ones that cost you nothing to direct support.
 
-- Get [20% off your first eligible Hostinger VPS plan](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB) with code `ZETQINFOOMAB`.
-- Get [$20 in Railway starter credit](https://railway.com?referralCode=QfZlHJ) when you sign up through the link and upgrade to a paid plan.
-- [Stream with Jellyfin or Plex on a managed RapidSeedbox](https://members.rapidseedbox.com/aff.php?aff=2342) with a compatible plan.
+## Hosting and seedboxes
 
-[CashPilot](https://github.com/GeiserX/CashPilot) can earn passive income by running apps on a machine you already have.
-Earnings depend on your country, ISP and hardware. CashPilot's referral links also support GeiserX projects.
+Some links below are referral links — using them supports this project at no extra cost to you.
 
-Find more offers in the [GeiserX referral directory](https://geiserx.github.io/referrals/).
+- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): up to 20% off your first 12+ month plan, for a Linux VPS to run the bot and slskd with Docker.
+- [RapidSeedbox](https://members.rapidseedbox.com/aff.php?aff=2342): a managed seedbox with Jellyfin or Plex to play the tracks the bot brings in.
 
-Star the project on GitHub or give directly through [GitHub Sponsors](https://github.com/sponsors/geiserx), [Patreon](https://www.patreon.com/geiser) or [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
+You do not need any of them to use telegram-slskd-local-bot. More offers are on [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
+
+## CashPilot
+
+[CashPilot](https://github.com/GeiserX/CashPilot) is a self-hosted dashboard that runs passive-income apps on hardware you already have. What it earns depends on your country, ISP and hardware.
+
+## Direct support
+
+- A star on [GitHub](https://github.com/GeiserX/telegram-slskd-local-bot) helps other people find the project.
+- [GitHub Sponsors](https://github.com/sponsors/geiserx)
+- [Buy Me a Coffee](https://www.buymeacoffee.com/geiser)
