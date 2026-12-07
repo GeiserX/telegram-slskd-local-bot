@@ -17,4 +17,4 @@ urllib3>=2.8.0
 certifi>=2026.11.20
 # Not used directly; mcp pulls it in. 1.45.1 bounds tracestate parsing
 # (GHSA-xcq7-p3pf-p88h).
-opentelemetry-api>=1.45.2
+opentelemetry-api>=1.45.3
