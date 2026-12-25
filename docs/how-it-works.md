@@ -1,3 +1,8 @@
+---
+title: "How track resolution, Soulseek scoring, and gating work"
+description: "Walk through Spotify and MusicBrainz resolution, slskd search and scoring, lossless spectrum gating, cover tagging, album downloads, and orphan sweeps."
+---
+
 # How it works
 
 Two front ends drive one pipeline. The Telegram bot reads your messages and taps; the [MCP server](mcp.md)

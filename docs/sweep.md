@@ -1,3 +1,8 @@
+---
+title: "Audit and upgrade your music library with library sweep"
+description: "Enable scheduled or manual library sweeps that audit files with ffmpeg and Chromaprint, then send better Soulseek copies to Telegram for your ear."
+---
+
 # Library sweep
 
 The library sweep goes through every song in your library and looks on Soulseek for a better copy of it. It never

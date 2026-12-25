@@ -1,4 +1,6 @@
 ---
+title: "Telegram slskd bot: download lossless music from Soulseek"
+description: "Telegram bot next to slskd that resolves tracks on Spotify, searches Soulseek, checks lossless spectra, and saves to your library or sends to chat."
 hide:
   - navigation
 ---

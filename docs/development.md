@@ -1,3 +1,8 @@
+---
+title: "Local development, architecture, SQLite schema, and releases"
+description: "Set up a local dev environment, review the pipeline and SQLite state architecture, run ruff and pytest, build Docker images, and publish releases."
+---
+
 # Development
 
 ## Set up

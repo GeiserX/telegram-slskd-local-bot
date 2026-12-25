@@ -1,3 +1,8 @@
+---
+title: "Deploy with Docker Compose, PyPI, or a local Bot API server"
+description: "Run the bot with Docker Compose or pip on Python 3.11+ alongside slskd, and add a local Bot API server to raise the Telegram upload cap to 2000 MB."
+---
+
 # Getting started
 
 <p>
