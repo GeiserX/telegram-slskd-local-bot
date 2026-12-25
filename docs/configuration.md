@@ -1,3 +1,8 @@
+---
+title: "Environment variables, upload limits, and Docker paths"
+description: "Reference for required tokens, allowed users, upload caps, lossless gate, wishlist, library sweep, health checks, and MCP environment variables."
+---
+
 # Configuration
 
 ## Environment variables

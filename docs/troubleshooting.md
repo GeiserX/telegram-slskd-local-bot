@@ -1,3 +1,8 @@
+---
+title: "Fix authorization, file permissions, timeouts, and logOut"
+description: "Resolve Telegram user allowlist denials, uid 1000 volume permissions, root-owned slskd downloads, local Bot API logOut errors, and upload timeouts."
+---
+
 # Troubleshooting
 
 ## The bot replies "You are not authorized to use this bot"

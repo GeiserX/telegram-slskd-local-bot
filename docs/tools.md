@@ -1,3 +1,8 @@
+---
+title: "Hosting, seedboxes, and discounts for running the bot"
+description: "Optional VPS and managed seedbox options for running the bot and slskd or streaming saved music, plus companion projects and ways to support the repo."
+---
+
 # Useful tools & discounts
 
 Tools and discounts that pair well with telegram-slskd-local-bot — from a server to run the bot and slskd on to a place to play the lossless tracks it brings in. You do not need any of them to use the bot.

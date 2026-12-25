@@ -1,3 +1,8 @@
+---
+title: "Commands, ranking, chat delivery, albums, and lossless gate"
+description: "Use bot commands, /import playlists, /wishlist alerts, chat delivery, whole-album downloads, result scoring, and the lossless gate against fake FLACs."
+---
+
 # Usage
 
 ## What the chat looks like

@@ -1,3 +1,8 @@
+---
+title: "Connect AI agents over stdio or HTTP with the MCP server"
+description: "Use the MCP server over stdio or bearer-authenticated HTTP so agents can resolve tracks, search Soulseek, download albums, and run library sweeps."
+---
+
 # MCP server
 
 The bot also speaks the [Model Context Protocol](https://modelcontextprotocol.io), so an agent such as Claude

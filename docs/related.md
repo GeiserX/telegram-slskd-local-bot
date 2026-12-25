@@ -1,3 +1,8 @@
+---
+title: "Related music pipeline tools and Telegram bots"
+description: "Companion GeiserX tools for self-hosted music libraries and Telegram automation, including slskd-transform, audio-transcode-watcher, and bot projects."
+---
+
 # Related projects
 
 Music pipeline:
